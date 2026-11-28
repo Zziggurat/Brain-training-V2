@@ -4,6 +4,10 @@ Una app para practicar cálculo mental a tu ritmo. Empiezas con multiplicaciones
 
 **[Probar Brain Training](https://zziggurat.github.io/Brain-training-V2/)**
 
+![Panel Análisis de Brain Training con el progreso semanal, las fortalezas y el historial de práctica](docs/analisis.png)
+
+*Datos de ejemplo.*
+
 El progreso se guarda en el navegador. En **Análisis** puedes ver cómo te fue y qué conviene practicar.
 
 ## Ejecutar en local
