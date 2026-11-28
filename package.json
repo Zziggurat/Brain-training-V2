@@ -7,10 +7,14 @@
     "lib": "lib"
   },
   "scripts": {
-    "test": "node --test"
+    "test": "node --test",
+    "test:browser": "node --test e2e/sesion.cjs"
   },
   "keywords": [],
   "author": "",
   "license": "ISC",
-  "type": "commonjs"
+  "type": "commonjs",
+  "devDependencies": {
+    "playwright-core": "1.61.1"
+  }
 }

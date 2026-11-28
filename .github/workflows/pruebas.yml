@@ -20,3 +20,6 @@ jobs:
         with:
           node-version: 24
       - run: npm test
+      - run: npm ci
+      - run: npx playwright-core install --with-deps chromium
+      - run: npm run test:browser

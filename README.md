@@ -21,3 +21,15 @@ Abre [localhost:8000](http://localhost:8000) en el navegador.
 ## Pruebas
 
 Con Node.js 24, ejecuta `npm test` desde la raíz. Las pruebas cubren cómo se ajusta la dificultad, cuándo reaparecen los ejercicios y cómo se generan los problemas de cada etapa. GitHub Actions las ejecuta en los pull requests y al actualizar `main`.
+
+La prueba de navegador completa una sesión inteligente y comprueba el resumen. Para correrla en local:
+
+```sh
+npm ci
+npx playwright-core install chromium
+npm run test:browser
+```
+
+## Licencia
+
+El código del proyecto se publica bajo la [licencia ISC](LICENSE).
